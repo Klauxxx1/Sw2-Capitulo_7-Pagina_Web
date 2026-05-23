@@ -1,0 +1,6 @@
+{
+  "name": "Coach Virtual",
+  "description": "Close the rift linking signals and action with personalized virtual coaching workflow solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
